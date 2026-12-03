@@ -1,0 +1,13 @@
+Dataset,Model,Accuracy,Precision,Recall,F1,ROC-AUC
+AI4I,Logistic Regression,0.776,0.118,0.863,0.208,0.886
+AI4I,Random Forest,0.976,0.603,0.863,0.71,0.989
+AI4I,SVM,0.959,0.447,0.902,0.597,0.976
+AI4I,Gradient Boosting,0.984,0.721,0.863,0.786,0.975
+Synthetic A,Logistic Regression,0.583,0.093,0.863,0.168,0.792
+Synthetic A,Random Forest,0.754,0.151,0.877,0.258,0.869
+Synthetic A,SVM,0.791,0.172,0.863,0.286,0.874
+Synthetic A,Gradient Boosting,0.74,0.142,0.863,0.244,0.872
+Synthetic B,Logistic Regression,0.755,0.218,0.852,0.348,0.872
+Synthetic B,Random Forest,0.871,0.358,0.852,0.504,0.931
+Synthetic B,SVM,0.846,0.316,0.87,0.464,0.924
+Synthetic B,Gradient Boosting,0.877,0.368,0.852,0.514,0.94

@@ -1,0 +1,6 @@
+{
+  "Logistic Regression": 0.5,
+  "Random Forest": 0.46,
+  "SVM": 0.5,
+  "Gradient Boosting": 0.58
+}
