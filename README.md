@@ -1,6 +1,6 @@
 # Predictive Maintenance and Workflow Analytics for CNC Milling Machines
 
-Final Year Project — Siti Radhiah binti Baharom, Universiti Teknologi PETRONAS.
+Final Year Project 
 
 Machine learning models that predict CNC milling machine failures before they happen, so maintenance can be scheduled instead of waiting for breakdowns. Trained and compared on the AI4I 2020 dataset and two synthetic CNC datasets, with a Streamlit dashboard for results and predictions.
 
